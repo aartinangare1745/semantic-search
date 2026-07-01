@@ -1,0 +1,56 @@
+# AI & Machine Learning
+Embeddings convert text into vectors where similar meaning results in similar vectors.
+Cosine similarity measures the angle between two vectors, not their distance.
+Gradient descent is an optimization algorithm that minimizes a loss function by moving opposite the gradient.
+Backpropagation computes gradients layer by layer using the chain rule.
+Overfitting happens when a model memorizes training data instead of learning general patterns.
+Regularization techniques like dropout and L2 penalty reduce overfitting.
+A neural network is a series of matrix multiplications followed by non-linear activation functions.
+The transformer architecture uses self-attention to weigh the importance of each token relative to others.
+BERT was pre-trained on masked language modeling and next sentence prediction tasks.
+Sentence Transformers fine-tunes BERT with contrastive learning to produce good sentence embeddings.
+A cross-encoder takes two sentences as joint input and scores their similarity directly.
+A bi-encoder encodes sentences independently, enabling fast pre-computation of document embeddings.
+Retrieval-Augmented Generation (RAG) combines vector search with an LLM to answer questions grounded in documents.
+Chunking splits long documents into smaller pieces before embedding because models have token limits.
+Chunk overlap prevents information from being lost at the boundaries between chunks.
+Vector databases like Chroma, Pinecone, and Weaviate store and index embeddings for fast retrieval.
+Semantic search finds relevant documents by meaning, not just keyword matching.
+Keyword search fails when the query and document use different words for the same concept.
+Temperature controls LLM randomness — 0 is deterministic, higher values are more creative.
+Tokens are the basic unit of text for LLMs — roughly 4 characters or 0.75 words in English.
+Context window is the maximum number of tokens an LLM can process in a single call.
+Hallucination occurs when an LLM generates confident but factually incorrect information.
+Prompt engineering is the practice of designing inputs to get better outputs from LLMs.
+System prompts set the behavior and persona of an LLM before the conversation starts.
+Function calling allows LLMs to call external tools and APIs in a structured way.
+
+# Python & Engineering
+List comprehensions are faster and more readable than equivalent for loops in Python.
+Generators use lazy evaluation — they yield values one at a time instead of storing them all in memory.
+Decorators in Python wrap functions to add behavior without modifying the original function.
+Context managers (with statements) ensure proper resource cleanup like closing files or DB connections.
+Virtual environments isolate Python dependencies per project, avoiding version conflicts.
+Git commit messages should describe what changed and why, not just what you did.
+A README should explain what the project does, how to install it, and how to use it.
+FastAPI is a modern Python web framework for building APIs with automatic OpenAPI documentation.
+Docker packages an application and its dependencies into a portable container.
+Environment variables store secrets and config outside of code — never hardcode API keys.
+Type hints in Python improve code readability and enable static analysis with tools like mypy.
+Unit tests verify individual functions work correctly in isolation.
+A requirements.txt file pins dependency versions so the project is reproducible.
+Logging is better than print statements in production — it includes timestamps and severity levels.
+Async functions in Python allow I/O-bound tasks to run concurrently without blocking.
+
+# Data & Statistics
+Pandas DataFrame is the primary data structure for tabular data in Python.
+iloc uses integer positions to index a DataFrame; loc uses labels.
+groupby followed by agg is the standard pattern for aggregating data in Pandas.
+Null values should be handled explicitly — decide to drop or fill based on the problem context.
+Standard scaling transforms features to have mean 0 and standard deviation 1.
+One-hot encoding converts categorical variables into binary columns — avoid for high-cardinality features.
+Cosine similarity between two vectors equals their dot product divided by the product of their magnitudes.
+The normal distribution is described by its mean and standard deviation — 68% of data falls within one std dev.
+p-value is the probability of observing results at least as extreme as yours, assuming the null hypothesis is true.
+Correlation measures linear relationship between variables — it does not imply causation.
+Precision measures how many retrieved items are relevant; recall measures how many relevant items were retrieved.
